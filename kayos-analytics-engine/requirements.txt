@@ -1,0 +1,27 @@
+# Web Framework & Server
+fastapi
+uvicorn
+
+# Financial Data & Market APIs
+yfinance
+nsepython
+
+# Data Processing & Analysis
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Deep Learning & NLP
+torch
+torchvision
+transformers
+
+# News & Sentiment
+gnews
+requests
+
+# Environment Variables
+python-dotenv
