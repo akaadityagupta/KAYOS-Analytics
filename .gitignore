@@ -122,3 +122,11 @@ Thumbs.db
 # Data and logs
 data/
 logs/
+
+# temp removal
+api.py
+main.py
+models/
+processors/
+utils/
+collectors/
