@@ -14,7 +14,7 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
+
 lib64/
 parts/
 sdist/
@@ -102,6 +102,7 @@ celerybeat.pid
 
 # Environments
 .env
+.env.local
 .venv/
 env/
 venv/
@@ -123,10 +124,3 @@ Thumbs.db
 data/
 logs/
 
-# temp removal
-api.py
-main.py
-models/
-processors/
-utils/
-collectors/

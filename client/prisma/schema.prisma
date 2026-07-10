@@ -1,0 +1,46 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  
+}
+
+model User {
+  id        String   @id @default(cuid())
+  clerkId   String   @unique
+  email     String   @unique
+  name      String?
+  imageUrl  String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  watchlist  WatchlistItem[]
+  aiHistory  AIHistory[]
+}
+
+model WatchlistItem {
+  id          String   @id @default(cuid())
+  symbol      String
+  companyName String?
+  addedAt     DateTime @default(now())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, symbol])
+}
+
+model AIHistory {
+  id             String   @id @default(cuid())
+  symbol         String
+  tickerMetadata Json
+  userContext    Json
+  liveMarketData Json
+  aiResponse     Json
+  createdAt      DateTime @default(now())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
