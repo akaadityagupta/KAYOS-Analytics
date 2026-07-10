@@ -1,0 +1,7 @@
+node_modules
+.env
+.env.local
+/lib/generated/prisma
+.next
+/lib/generated/prisma
+package-lock.json
